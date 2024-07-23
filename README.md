@@ -16,7 +16,7 @@
 
 ## Project Overview
 
-Natural disasters can have a significant impact on people's lives, and social media has become an important source of information during such events. This project aims to build a machine learning model that can classify tweets as disaster-related or not, based on their text content. The project utilizes Natural Language Processing (NLP) techniques to preprocess and analyze the text and trains several machine learning models to predict the classification of each tweet.
+Developed a sentiment analysis pipeline to classify disaster tweets, utilizing NLTK for text preprocessing and TF-IDF for feature extraction. Implemented a Naive Bayes classifier, targeting approximately 85% accuracy. Additionally, trained a deep learning LSTM model, achieving an accuracy of 85% on the tweets.
 
 
 ## Data
@@ -60,8 +60,13 @@ The best-performing model is loaded for test on new data, to classify new tweets
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
 
+[![GitHub watchers](https://img.shields.io/github/watchers/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot.svg?style=social&label=Watch)](https://GitHub.com/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot/watchers/?WT.mc_id=academic-105485-koreyst)
+[![GitHub forks](https://img.shields.io/github/forks/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot.svg?style=social&label=Fork)](https://GitHub.com/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot/network/?WT.mc_id=academic-105485-koreyst)
+[![GitHub stars](https://img.shields.io/github/stars/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot.svg?style=social&label=Star)](https://GitHub.com/elsayedelmandoh/naive-bayes-LSTM-for-sentiment-analysis-NLP-widebot/stargazers/?WT.mc_id=academic-105485-koreyst)
+
 ## Author
 
-This repository is maintained by Elsayed Elmandoh, an AI Engineer passionate. You can connect with Elsayed on [LinkedIn](https://www.linkedin.com/in/elsayed-elmandoh-77544428a/) or follow him on [Twitter\X](https://x.com/aang0007) for updates and discussions related to NLP and Deep learning.
+This repository is maintained by Elsayed Elmandoh, an AI Engineer. You can connect with Elsayed on [LinkedIn and Twitter/X](https://linktr.ee/elsayedelmandoh) for updates and discussions related to Machine learning, deep learning and NLP.
 
-Happy coding and NLP!
+Happy coding!
+
